@@ -34,6 +34,10 @@ title: Aleph Void, LLC
       --accent-glow: rgba(139, 92, 246, 0.15);
     }
 
+    #bug-bounty {
+      scroll-margin-top: 6rem;
+    }
+
     html {
       scroll-behavior: smooth;
     }
@@ -319,6 +323,89 @@ title: Aleph Void, LLC
 
     .product-actions .service-link {
       margin-top: 0;
+    }
+
+    /* Spotlight callout */
+    .spotlight {
+      margin-top: 2rem;
+      border: 1px solid var(--accent);
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent-glow), transparent 70%), var(--bg-card);
+      padding: 2.25rem 2.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .spotlight-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--accent-light);
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+    }
+
+    .spotlight h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.6rem;
+    }
+
+    .spotlight p {
+      color: var(--text-secondary);
+      max-width: 620px;
+      line-height: 1.7;
+      font-size: 0.95rem;
+    }
+
+    .spotlight-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .spotlight-actions a {
+      display: inline-block;
+      text-align: center;
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    .spotlight-actions .primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .spotlight-actions .primary:hover {
+      background: var(--accent-light);
+    }
+
+    .spotlight-actions .ghost {
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .spotlight-actions .ghost:hover {
+      border-color: var(--accent);
+      color: var(--text-primary);
+    }
+
+    @media (max-width: 767px) {
+      .spotlight {
+        padding: 1.75rem;
+      }
+
+      .spotlight-actions {
+        width: 100%;
+      }
     }
 
     /* Expertise */
@@ -652,9 +739,21 @@ title: Aleph Void, LLC
             <li>CPU, memory & peripheral modeling</li>
             <li>Browser (WebAssembly), desktop & CI</li>
             <li>Debugging, tracing & damage detection</li>
-            <li>Update, backup & custom firmware tooling</li>
+            <li>Hardware bug bounty research, no bricked devices</li>
           </ul>
           <a href="/firmware-emulation.html" class="service-link">Learn more &rarr;</a>
+        </div>
+      </div>
+
+      <div class="spotlight" id="bug-bounty">
+        <div>
+          <p class="spotlight-label">// For Hardware #BugBounty Researchers</p>
+          <h3>Emulators that fully run your device's firmware</h3>
+          <p>If you have at least one copy of the firmware, we can build an emulator that fully runs it. Test safety-critical features in an emulated environment first, and develop critical vulnerabilities without bricking the test device in your lab. Send us the device details and the firmware image.</p>
+        </div>
+        <div class="spotlight-actions">
+          <a href="mailto:contact@alephvoid.com?subject=Firmware%20Emulator%20for%20Bug%20Bounty%20Research" class="primary">Send Device Details &rarr;</a>
+          <a href="/firmware-emulation.html#bug-bounty" class="ghost">How It Works</a>
         </div>
       </div>
     </div>

@@ -34,6 +34,10 @@ title: Firmware Emulation
       --accent-glow: rgba(139, 92, 246, 0.15);
     }
 
+    #bug-bounty {
+      scroll-margin-top: 6rem;
+    }
+
     html {
       scroll-behavior: smooth;
     }
@@ -780,6 +784,39 @@ title: Firmware Emulation
     </div>
   </div>
 
+  <section class="content-section" id="bug-bounty">
+    <div class="content-inner">
+      <p class="section-label">// For Hardware Bug Bounty Researchers</p>
+      <h2 class="section-title">Find the Bug, Keep the Device</h2>
+      <p class="section-desc">
+        If you are a hardware bug bounty researcher and have at least one copy of the firmware, we can build an emulator that fully runs it. Test safety-critical features in an emulated environment before you try them on real hardware, and develop critical vulnerabilities without bricking the test device in your lab.
+      </p>
+
+      <div class="offer-grid">
+        <div class="offer-card">
+          <h3>One Firmware Image Is Enough</h3>
+          <p>An update package, a vendor download, or a flash dump. We recover the hardware the firmware expects and model it, so the unmodified image boots and runs.</p>
+        </div>
+        <div class="offer-card">
+          <h3>Test Safety-Critical Paths Safely</h3>
+          <p>Exercise bootloaders, update paths, flash writes, and other dangerous code in software first. Damage detectors flag destructive behavior before it reaches a physical unit.</p>
+        </div>
+        <div class="offer-card">
+          <h3>Iterate Without Bricking</h3>
+          <p>Crash it, reset it, and try again. Develop exploits with breakpoints, memory inspection, and instruction traces, and move to the real device only once the chain works.</p>
+        </div>
+      </div>
+
+      <div class="cta-box" style="margin-top:1.5rem;">
+        <div>
+          <h2>Send us the device details and firmware image.</h2>
+          <p>Include the device make and model, the MCU if you know it, the firmware version, and what you are trying to test. We'll reply with a scoping assessment.</p>
+        </div>
+        <a href="mailto:contact@alephvoid.com?subject=Firmware%20Emulator%20for%20Bug%20Bounty%20Research" class="btn btn-primary">contact@alephvoid.com &rarr;</a>
+      </div>
+    </div>
+  </section>
+
   <section class="content-section">
     <div class="content-inner">
       <p class="section-label">// The Service</p>
@@ -823,8 +860,8 @@ title: Firmware Emulation
       <h2 class="section-title">Why Emulate Firmware?</h2>
       <div class="offer-grid">
         <div class="offer-card">
-          <h3>Security Research</h3>
-          <p>Fuzz, trace, and analyze firmware at scale. Inspect any instruction or memory access without JTAG, and without risking a scarce device.</p>
+          <h3>Security Research &amp; Bug Bounties</h3>
+          <p>Fuzz, trace, and analyze firmware at scale. Inspect any instruction or memory access without JTAG, and develop exploits without risking a scarce device. <a href="#bug-bounty" style="color:var(--accent-light);text-decoration:none;">For bug bounty researchers &rarr;</a></p>
         </div>
         <div class="offer-card">
           <h3>Legacy &amp; Discontinued Products</h3>
