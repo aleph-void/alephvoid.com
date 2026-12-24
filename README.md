@@ -1,4 +1,4 @@
-# Aleph Void, LLC
+# Aleph Void LLC
 
 [![Sponsor Aleph Void](https://img.shields.io/badge/Sponsor-Aleph%20Void-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/aleph-void)
 
@@ -6,7 +6,7 @@
 
 [https://alephvoid.com](https://alephvoid.com)
 
-Aleph Void, LLC delivers expert software security assessments, reverse engineering, and software engineering services for organizations that demand precision.
+Aleph Void LLC delivers expert software security assessments, reverse engineering, and software engineering services for organizations that demand precision.
 
 ## Services
 
